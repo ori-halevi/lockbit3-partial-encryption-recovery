@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------------------
+# This repository publishes METHOD, never DATA.
+#
+# The working tree of the real incident holds recovered encryption keys and
+# ~84,000 real personal file paths. None of it belongs here. The rules below
+# are deliberately broad: it is cheap to un-ignore a file on purpose and
+# expensive to un-publish one by accident.
+# ---------------------------------------------------------------------------
+
+# --- recovered key material -------------------------------------------------
+*.pickle
+*.pkl
+keys*
+footers*
+*.key
+*.bin
+
+# --- manifests and audits: every row is a real personal path ----------------
+*.csv
+RECOVERY-MANIFEST*
+DECODE-AUDIT*
+verify_report*
+*-index.json
+i_index.json
+
+# --- run logs: they print source paths and file names -----------------------
+*.log
+logs/
+*_run_*.txt
+BOKER*.md
+
+# --- the private working notes ----------------------------------------------
+# CLAUDE.md is the incident journal. It names real files and real people.
+CLAUDE.md
+MEDIA-ASSETS.md
+notes-private/
+private/
+
+# --- anything carved, decrypted or rebuilt ----------------------------------
+RECOVERED-*/
+RECOVERED-LockBit/
+SALVAGED-*/
+PHOTOS-*/
+THUMBS-*/
+WHATSAPP-*/
+CARVE-*/
+UNDELETE-*/
+_staging/
+_rejected/
+_scratch/
+_unverified/
+_suspect/
+*.part
+
+# --- media and screenshots are opt-in, not opt-out --------------------------
+# images/ holds the three reviewed figures and is force-added in git;
+# nothing else image-like gets in by default.
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.mpg
+*.mpeg
+*.wmv
+*.jpg
+*.jpeg
+*.zip
+shots/
+!images/*.png
+
+# --- python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# --- editors and OS ---------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
