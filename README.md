@@ -170,3 +170,10 @@ verifier.
 The incident work is complete. The code is published as a record of method,
 not as a maintained product. Issues and questions are welcome; feature
 requests are not.
+
+## License
+
+[Apache License 2.0](LICENSE). Use it, adapt it, publish what you learn from
+it. The one thing it does not give you is a warranty: this code was written
+against one incident, and the section above lists the ways it has already
+been wrong.
